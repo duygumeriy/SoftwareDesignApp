@@ -1,0 +1,502 @@
+[
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-13",
+    "hour": 14,
+    "actual": 2815,
+    "predicted": 80,
+    "absoluteError": 2735,
+    "percentageError": 97.16
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-13",
+    "hour": 15,
+    "actual": 2464,
+    "predicted": 89,
+    "absoluteError": 2375,
+    "percentageError": 96.39
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-17",
+    "hour": 16,
+    "actual": 2280,
+    "predicted": 90,
+    "absoluteError": 2189,
+    "percentageError": 96.01
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-05",
+    "hour": 16,
+    "actual": 2140,
+    "predicted": 76,
+    "absoluteError": 2064,
+    "percentageError": 96.45
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-28",
+    "hour": 16,
+    "actual": 2113,
+    "predicted": 57,
+    "absoluteError": 2056,
+    "percentageError": 97.3
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-12",
+    "hour": 16,
+    "actual": 2105,
+    "predicted": 53,
+    "absoluteError": 2052,
+    "percentageError": 97.48
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-26",
+    "hour": 16,
+    "actual": 2200,
+    "predicted": 207,
+    "absoluteError": 1992,
+    "percentageError": 90.55
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-24",
+    "hour": 17,
+    "actual": 1977,
+    "predicted": 34,
+    "absoluteError": 1943,
+    "percentageError": 98.28
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-13",
+    "hour": 13,
+    "actual": 2008,
+    "predicted": 72,
+    "absoluteError": 1936,
+    "percentageError": 96.41
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-27",
+    "hour": 16,
+    "actual": 1959,
+    "predicted": 29,
+    "absoluteError": 1930,
+    "percentageError": 98.52
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-22",
+    "hour": 15,
+    "actual": 2006,
+    "predicted": 78,
+    "absoluteError": 1928,
+    "percentageError": 96.11
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-22",
+    "hour": 16,
+    "actual": 2036,
+    "predicted": 108,
+    "absoluteError": 1927,
+    "percentageError": 94.65
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-24",
+    "hour": 16,
+    "actual": 1974,
+    "predicted": 50,
+    "absoluteError": 1924,
+    "percentageError": 97.47
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-17",
+    "hour": 15,
+    "actual": 1993,
+    "predicted": 80,
+    "absoluteError": 1913,
+    "percentageError": 95.99
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-17",
+    "hour": 17,
+    "actual": 2028,
+    "predicted": 148,
+    "absoluteError": 1879,
+    "percentageError": 92.65
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-30",
+    "hour": 16,
+    "actual": 1949,
+    "predicted": 79,
+    "absoluteError": 1870,
+    "percentageError": 95.95
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-10",
+    "hour": 16,
+    "actual": 1913,
+    "predicted": 56,
+    "absoluteError": 1856,
+    "percentageError": 97.02
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-30",
+    "hour": 15,
+    "actual": 1900,
+    "predicted": 51,
+    "absoluteError": 1848,
+    "percentageError": 97.26
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-18",
+    "hour": 16,
+    "actual": 2042,
+    "predicted": 198,
+    "absoluteError": 1844,
+    "percentageError": 90.3
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-24",
+    "hour": 15,
+    "actual": 1911,
+    "predicted": 69,
+    "absoluteError": 1842,
+    "percentageError": 96.39
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-20",
+    "hour": 15,
+    "actual": 1980,
+    "predicted": 141,
+    "absoluteError": 1839,
+    "percentageError": 92.88
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-26",
+    "hour": 16,
+    "actual": 1861,
+    "predicted": 27,
+    "absoluteError": 1834,
+    "percentageError": 98.55
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-25",
+    "hour": 16,
+    "actual": 1947,
+    "predicted": 119,
+    "absoluteError": 1827,
+    "percentageError": 93.84
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-17",
+    "hour": 16,
+    "actual": 1967,
+    "predicted": 141,
+    "absoluteError": 1826,
+    "percentageError": 92.83
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-10",
+    "hour": 16,
+    "actual": 1902,
+    "predicted": 78,
+    "absoluteError": 1824,
+    "percentageError": 95.9
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-19",
+    "hour": 16,
+    "actual": 2067,
+    "predicted": 265,
+    "absoluteError": 1802,
+    "percentageError": 87.18
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-15",
+    "hour": 16,
+    "actual": 1889,
+    "predicted": 89,
+    "absoluteError": 1800,
+    "percentageError": 95.29
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-15",
+    "hour": 15,
+    "actual": 1881,
+    "predicted": 83,
+    "absoluteError": 1797,
+    "percentageError": 95.53
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-08",
+    "hour": 16,
+    "actual": 1867,
+    "predicted": 79,
+    "absoluteError": 1787,
+    "percentageError": 95.72
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-20",
+    "hour": 16,
+    "actual": 2052,
+    "predicted": 272,
+    "absoluteError": 1780,
+    "percentageError": 86.74
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-22",
+    "hour": 16,
+    "actual": 2017,
+    "predicted": 242,
+    "absoluteError": 1774,
+    "percentageError": 87.95
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-21",
+    "hour": 16,
+    "actual": 2207,
+    "predicted": 442,
+    "absoluteError": 1765,
+    "percentageError": 79.97
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-21",
+    "hour": 15,
+    "actual": 1968,
+    "predicted": 203,
+    "absoluteError": 1764,
+    "percentageError": 89.63
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-02",
+    "hour": 16,
+    "actual": 1933,
+    "predicted": 169,
+    "absoluteError": 1764,
+    "percentageError": 91.26
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-28",
+    "hour": 15,
+    "actual": 1820,
+    "predicted": 59,
+    "absoluteError": 1761,
+    "percentageError": 96.76
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-11",
+    "hour": 16,
+    "actual": 1809,
+    "predicted": 48,
+    "absoluteError": 1760,
+    "percentageError": 97.29
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-01",
+    "hour": 15,
+    "actual": 1837,
+    "predicted": 79,
+    "absoluteError": 1758,
+    "percentageError": 95.7
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-08",
+    "hour": 15,
+    "actual": 1835,
+    "predicted": 78,
+    "absoluteError": 1756,
+    "percentageError": 95.69
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-22",
+    "hour": 17,
+    "actual": 1864,
+    "predicted": 109,
+    "absoluteError": 1755,
+    "percentageError": 94.15
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-25",
+    "hour": 17,
+    "actual": 1821,
+    "predicted": 89,
+    "absoluteError": 1731,
+    "percentageError": 95.06
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-17",
+    "hour": 15,
+    "actual": 1796,
+    "predicted": 78,
+    "absoluteError": 1718,
+    "percentageError": 95.66
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-26",
+    "hour": 17,
+    "actual": 1761,
+    "predicted": 44,
+    "absoluteError": 1716,
+    "percentageError": 97.44
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-03",
+    "hour": 16,
+    "actual": 1852,
+    "predicted": 139,
+    "absoluteError": 1712,
+    "percentageError": 92.44
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-08",
+    "hour": 17,
+    "actual": 1776,
+    "predicted": 65,
+    "absoluteError": 1711,
+    "percentageError": 96.34
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-10",
+    "hour": 17,
+    "actual": 1800,
+    "predicted": 94,
+    "absoluteError": 1706,
+    "percentageError": 94.78
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-29",
+    "hour": 16,
+    "actual": 1783,
+    "predicted": 79,
+    "absoluteError": 1704,
+    "percentageError": 95.57
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-22",
+    "hour": 17,
+    "actual": 1857,
+    "predicted": 153,
+    "absoluteError": 1703,
+    "percentageError": 91.71
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-09",
+    "hour": 16,
+    "actual": 1794,
+    "predicted": 92,
+    "absoluteError": 1702,
+    "percentageError": 94.87
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-12-18",
+    "hour": 15,
+    "actual": 1830,
+    "predicted": 131,
+    "absoluteError": 1698,
+    "percentageError": 92.79
+  },
+  {
+    "stationId": "1006019",
+    "stationName": "Cumhuriyet Meydanı",
+    "date": "2025-11-22",
+    "hour": 13,
+    "actual": 1819,
+    "predicted": 123,
+    "absoluteError": 1696,
+    "percentageError": 93.24
+  }
+]

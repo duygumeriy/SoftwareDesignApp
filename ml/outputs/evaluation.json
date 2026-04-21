@@ -1,0 +1,12 @@
+{
+  "modelType": "RandomForestRegressor",
+  "generatedAt": "2026-04-05T15:46:26Z",
+  "trainSize": 434362,
+  "validationSize": 74353,
+  "mae": 102.469,
+  "rmse": 182.9249,
+  "mape": 822.9038,
+  "r2": -0.0927,
+  "peakHourDefinition": "Peak hours: 07:00–09:00 and 17:00–19:00 (commute windows)",
+  "notes": "Validation uses time-based split; no future leakage. MAPE omitted when actuals near zero."
+}

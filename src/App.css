@@ -1,0 +1,8 @@
+/* App-level overrides — minimal; layout is handled by Layout and Tailwind */
+
+/* Only constrain centered layout for auth pages (login/register) when needed */
+.auth-layout {
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+}

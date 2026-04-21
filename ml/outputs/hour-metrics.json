@@ -1,0 +1,242 @@
+[
+  {
+    "hour": 0,
+    "sampleCount": 869,
+    "mae": 94.5911,
+    "rmse": 108.8512,
+    "meanActual": 2.3763,
+    "meanPredicted": 96.8203,
+    "errorBias": 94.444,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 1,
+    "sampleCount": 12,
+    "mae": 108.1659,
+    "rmse": 154.083,
+    "meanActual": 4.5833,
+    "meanPredicted": 112.7493,
+    "errorBias": 108.1659,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 2,
+    "sampleCount": 12,
+    "mae": 65.5677,
+    "rmse": 73.9009,
+    "meanActual": 6.9167,
+    "meanPredicted": 72.4844,
+    "errorBias": 65.5677,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 3,
+    "sampleCount": 11,
+    "mae": 68.7689,
+    "rmse": 75.0584,
+    "meanActual": 14.9091,
+    "meanPredicted": 77.1223,
+    "errorBias": 62.2132,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 4,
+    "sampleCount": 31,
+    "mae": 77.2752,
+    "rmse": 80.6457,
+    "meanActual": 1.0,
+    "meanPredicted": 78.2752,
+    "errorBias": 77.2752,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 5,
+    "sampleCount": 2559,
+    "mae": 88.4558,
+    "rmse": 111.9051,
+    "meanActual": 4.7765,
+    "meanPredicted": 93.2322,
+    "errorBias": 88.4558,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 6,
+    "sampleCount": 3841,
+    "mae": 66.6503,
+    "rmse": 91.1996,
+    "meanActual": 35.7912,
+    "meanPredicted": 91.4171,
+    "errorBias": 55.6259,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 7,
+    "sampleCount": 4001,
+    "mae": 118.6713,
+    "rmse": 176.274,
+    "meanActual": 143.7151,
+    "meanPredicted": 92.7291,
+    "errorBias": -50.986,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 8,
+    "sampleCount": 4011,
+    "mae": 118.782,
+    "rmse": 183.5855,
+    "meanActual": 149.7906,
+    "meanPredicted": 93.3416,
+    "errorBias": -56.449,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 9,
+    "sampleCount": 3984,
+    "mae": 87.0315,
+    "rmse": 135.1172,
+    "meanActual": 106.254,
+    "meanPredicted": 93.4721,
+    "errorBias": -12.7819,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 10,
+    "sampleCount": 4000,
+    "mae": 79.8849,
+    "rmse": 127.2701,
+    "meanActual": 94.326,
+    "meanPredicted": 91.3993,
+    "errorBias": -2.9267,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 11,
+    "sampleCount": 4013,
+    "mae": 94.2151,
+    "rmse": 159.8033,
+    "meanActual": 118.2088,
+    "meanPredicted": 89.8408,
+    "errorBias": -28.368,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 12,
+    "sampleCount": 4005,
+    "mae": 113.2662,
+    "rmse": 188.8304,
+    "meanActual": 147.0045,
+    "meanPredicted": 89.7753,
+    "errorBias": -57.2292,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 13,
+    "sampleCount": 4025,
+    "mae": 122.4693,
+    "rmse": 211.9099,
+    "meanActual": 156.0581,
+    "meanPredicted": 89.9214,
+    "errorBias": -66.1367,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 14,
+    "sampleCount": 4025,
+    "mae": 125.4404,
+    "rmse": 242.2755,
+    "meanActual": 153.0152,
+    "meanPredicted": 89.7989,
+    "errorBias": -63.2162,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 15,
+    "sampleCount": 4021,
+    "mae": 161.2962,
+    "rmse": 296.8831,
+    "meanActual": 197.8523,
+    "meanPredicted": 89.8722,
+    "errorBias": -107.9801,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 16,
+    "sampleCount": 4022,
+    "mae": 156.3163,
+    "rmse": 305.2115,
+    "meanActual": 192.174,
+    "meanPredicted": 91.3449,
+    "errorBias": -100.8291,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 17,
+    "sampleCount": 4020,
+    "mae": 135.4465,
+    "rmse": 265.8673,
+    "meanActual": 167.8137,
+    "meanPredicted": 90.8889,
+    "errorBias": -76.9248,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 18,
+    "sampleCount": 4017,
+    "mae": 103.3083,
+    "rmse": 193.2143,
+    "meanActual": 125.3241,
+    "meanPredicted": 90.3208,
+    "errorBias": -35.0033,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 19,
+    "sampleCount": 3955,
+    "mae": 74.3086,
+    "rmse": 117.1097,
+    "meanActual": 72.5901,
+    "meanPredicted": 90.188,
+    "errorBias": 17.5979,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 20,
+    "sampleCount": 3861,
+    "mae": 68.7041,
+    "rmse": 97.4993,
+    "meanActual": 47.5444,
+    "meanPredicted": 89.3969,
+    "errorBias": 41.8525,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 21,
+    "sampleCount": 3812,
+    "mae": 68.9509,
+    "rmse": 93.5118,
+    "meanActual": 39.703,
+    "meanPredicted": 88.6282,
+    "errorBias": 48.9251,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 22,
+    "sampleCount": 3758,
+    "mae": 72.7896,
+    "rmse": 95.6211,
+    "meanActual": 36.4928,
+    "meanPredicted": 89.7297,
+    "errorBias": 53.2369,
+    "reliabilityLabel": "düşük güven"
+  },
+  {
+    "hour": 23,
+    "sampleCount": 3488,
+    "mae": 77.3263,
+    "rmse": 95.6467,
+    "meanActual": 13.2414,
+    "meanPredicted": 89.8715,
+    "errorBias": 76.6301,
+    "reliabilityLabel": "düşük güven"
+  }
+]
